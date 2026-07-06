@@ -2,29 +2,64 @@
 
 ## Comments to my Solutions
 
-| Year | Day | Difficulty | Comment                                                                                                 |
-| :--: | :-: | :--------: | ------------------------------------------------------------------------------------------------------- |
-| 2024 |  1  |    1/10    |                                                                                                         |
-| 2024 |  2  |    2/10    |                                                                                                         |
-| 2024 |  3  |    4/10    | `⊜` and format strings instead of regex is cool `°/$"_do()_"` is really cool                            |
-| 2024 |  4  |    1/10    | Uiua probably allows the most direct approach for this problem                                          |
-| 2024 |  5  |    5/10    | `⊢⊣↯2_∞` is funny for the middle value. Stack manipulation for part 2 was slightly annoying             |
-| 2024 |  6  |    6/10    | path for loop detection is cool                                                                         |
-| 2024 |  7  |    2/10    | very brute-force-y solution                                                                             |
-| 2024 |  8  |    4/10    | `∊⇡` is a cool bounds check                                                                             |
-| 2024 |  9  |    5/10    | unfortunately very slow                                                                                 |
-| 2024 | 10  |    2/10    | `path` may be one of the coolest modifiers ever also part2 being easier than 1 is funny                 |
-| 2024 | 11  |    4/10    | surprisingly quick for no dictionaries                                                                  |
-| 2024 | 12  |    3/10    | `⧈` corner counting is fun and 2d `⊜` is very convenient                                                |
-| 2024 | 13  |    4/10    | i like my implementation of Cramers rule for solving the linear systems                                 |
-| 2024 | 14  |    3/10    | The Part 2 task is very vague                                                                           |
-| 2024 | 15  |    7/10    | encountered many bugs and the solution is pretty convoluted especially for part 2 but `⍜⨬` is very cool |
-| 2024 | 16  |    3/10    | `path` is really making these problems easy                                                             |
-| 2024 | 17  |    9/10    |                                                                                                         |
-| 2024 | 18  |    5/10    | had some stupid bugs while implementing the binary search                                               |
-| 2024 | 20  |    4/10    | there is probably a way smarter approach but `⧅₂<` is the most direct                                   |
-| 2024 | 22  |    4/10    | spend long on part 2 because I thought you buy after the sequence, `°⊥` for making "keys" is cool       |
-| 2024 | 23  |    8/10    | really wish i could do `⍜⍜♭⊛`, `=₁₉◿₂₆` for checking stat with `@t` is funny                            |
+Legend:
+🟢 Easy
+🔵 Normal
+🟡 Hard
+🟠 Harder
+🔴 Insane
+
+### 2024
+
+Some of the 2024 solutions are currently very slow and some of the solutions do not work do to changes in uiua. I will maybe go around fixing them.
+
+- 🟢 Day 1
+- 🟢 Day 2
+- 🟡 Day 3
+  - `⊜` and format strings instead of regex is cool.
+  - `°/$"_do()_"` is really cool.
+- 🟢 Day 4
+  - Uiua probably allows the most direct approach for this problem.
+- 🟡 Day 5
+  - `⊢⊣↯2_∞` is funny for the middle value.
+  - Stack manipulation for Part 2 was slightly annoying.
+- 🟠 Day 6
+  - `path` for loop detection is cool.
+- 🟢 Day 7
+  - Very brute-force-y solution.
+- 🟡 Day 8
+  - `∊⇡` is a cool bounds check.
+- 🟡 Day 9
+  - Unfortunately very slow.
+- 🟢 Day 10
+  - `path` may be one of the coolest modifiers ever.
+  - Part 2 being easier than Part 1 is funny.
+- 🟡 Day 11
+  - Surprisingly quick for having no dictionaries.
+- 🔵 Day 12
+  - `⧈` corner counting is fun.
+  - 2D `⊜` is very convenient.
+- 🟡 Day 13
+  - I like my implementation of Cramer's rule for solving the linear systems.
+- 🔵 Day 14
+  - Part 2 is very vague.
+- 🔴 Day 15
+  - Encountered many bugs.
+  - The solution is pretty convoluted, especially for Part 2.
+  - `⍜⨬` is very cool.
+- 🔵 Day 16
+  - `path` is really making these problems easy.
+- 🔴 Day 17
+- 🟡 Day 18
+  - Had some stupid bugs while implementing the binary search.
+- 🟡 Day 20
+  - There is probably a much smarter approach, but `⧅₂<` is the most direct.
+- 🟡 Day 22
+  - Spent a long time on Part 2 because I thought you buy after the sequence.
+  - `°⊥` for making "keys" is cool.
+- 🔴 Day 23
+  - Really wish I could do `⍜⍜♭⊛`.
+  - `=₁₉◿₂₆` for checking a set with `@t` is funny.
 
 ## Solution Format
 
