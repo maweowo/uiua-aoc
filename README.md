@@ -9,6 +9,7 @@ Legend:
 🟠 Harder
 🔴 Insane
 
+
 ### 2024
 
 Some of the 2024 solutions are currently very slow and some of the solutions do not work do to changes in uiua. I will maybe go around fixing them.
@@ -61,6 +62,10 @@ Some of the 2024 solutions are currently very slow and some of the solutions do 
   - Really wish I could do `⍜⍜♭⊛`.
   - `=₁₉◿₂₆` for checking a set with `@t` is funny.
 
+### 2025
+
+
+
 ## Solution Format
 
 I made a small script to generate my solution files in a similar pattern. With `make.ua 2024 9`, you can create the file `2024\09.ua` with the following content:
@@ -75,7 +80,7 @@ B ←
 
 ┌─╴test
 └─╴
-```
+````
 
 The test can be used to fill in the test cases from the Example Due to A and B often having a similar Start(parsing Numbers from a List) and a Similar End(summing Results) It is ogten Practical to make a `Do!` makro one can see this in 2024 day 1
 
