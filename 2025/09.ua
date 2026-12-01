@@ -1,10 +1,17 @@
 # Experimental!
 ~ "git: github.com/amatgil/steal-gift" ~ AoCGet
 
-A ← /↥/×+1⌵/-⍉⧅₂<⋕°csv
-B ← 0
+A ← /↥♭ ⧋/×¬˙⊞- ⋕°csv
+B ← /↥▽⊃(
+  ◿₂°⊏ ◫⊟₃⊂⊂⊸⊃⊣⟜⊢
+  ₑ₋₁ ≡(⨬/×⋅/≠⊙(°≡⊟⍜⊢⇌◫<))
+  +˜⊏ ÷₂C₂ ◿₄¬\↥\+
+  ◫⊟⊂⊸⊣
+  /×/↥°⍉/≠°⍉⊞< ∩≡⍜⍉≡⍆ # ensure left corner top
+| /×+₁⌵/-⍉◌
+)⟜⧅₂<⋕°csv
 
-# &p$"A: _\nB: _" ⊃A B AoCGet 2025 9
+&p$"A: _\nB: _" ⊃A B AoCGet 2025 9
 
 ┌─╴test
   $ 7,1
