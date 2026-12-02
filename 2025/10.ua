@@ -1,15 +1,16 @@
 # Experimental!
 ~ "git: github.com/amatgil/steal-gift" ~ AoCGet
 
-Split ← ⊙˜⊙∘⊓(=@#|⬚0≡⌞◇(°⊚⊜⋕⊸∊)+@0⇡10⊜□⊸≠@)|⊜⋕⊸≠@,)°$"[_] _ {_}"
+ε ← 1e¯2
 
-A ← /+⊜(◌path≡⌞⊃1≠(/×=₀) ⊙◌Split)⊸≠@\n
-B ← (
-  ⊜(⟜&p⧻⊢path(▽≡/×⊸≥₀+⌞|/×=₀|⍜°√/+) ⋅⊙¯Split)⊸≠@\n
-  /+-1
-)
+Split ← ⊓(=@#|⬚0⊜(°⊚⊜⋕⊸∊+@0⇡10)⊸≠@)|⊜⋕⊸≠@,)°$"[_] _ {_}"
+
+A ← /+⊜(◌path≡⌞⊃1≠(/×=₀) ⊙⊙◌Split)⊸≠@\n
+
+B ← 0 # did not solve in uiua solved with scipy milp
 
 &p$"A: _\nB: _" ⊃A B AoCGet 2025 10
+
 
 ┌─╴test
   $ [.##.] (3) (1,3) (2) (2,3) (0,2) (0,1) {3,5,4,7}
