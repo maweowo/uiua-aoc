@@ -7,7 +7,7 @@
   $$ A ← 0
   $$ B ← 0
   $$
-  $$ &p$"A: \_\nB: \_" ⊃A B AoCGet _ _
+  $$ &p$"Time: \_s A: \_ B: \_" ⍜now⊃A B AoCGet _ _
   $$
   $$ ┌─╴test
   $$ └─╴

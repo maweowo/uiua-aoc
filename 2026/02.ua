@@ -6,7 +6,7 @@ Do! ← /+⍜-₁◿₆◫-⊂0 ^⋉ "roygbv"
 A ← Do!∘
 B ← Do!(⍜▽⇌⊸≠₀⍆)
 
-&p$"A: _\nB: _" ⊃A B AoCGet 2026 2
+&p$"Time: _s  A: _ B: _" ⍜now⊃A B AoCGet 2026 2
 
 ┌─╴test
   ⍤⤙≍ 16 A "obbvb"

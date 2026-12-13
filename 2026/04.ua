@@ -6,7 +6,7 @@ Len ← ⍢(+₁⊙◌|/↥>₁≡(⧻◴▽)⊸≠@?⍉◫⌞∘⟜(⬚@?⌝↘
 A ← /+⊜Len⊸≠@\n
 B ← Len▽⊸≠@\n
 
-&p$"A: _\nB: _" ⊃A B AoCGet 2026 4
+&p$"Time: _s  A: _ B: _" ⍜now⊃A B AoCGet 2026 4
 
 ┌─╴test
   $ rgbrgbrgbr

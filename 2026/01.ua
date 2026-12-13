@@ -5,7 +5,7 @@ MultIDS! ← /×↙₃⊏^°▽⍆⊜⋕⊸≠@\n
 A        ← MultIDS!⍖
 B        ← MultIDS!⍏
 
-&p$"A: _\nB: _" ⊃A B AoCGet 2026 1
+&p$"Time: _s  A: _ B: _" ⍜now⊃A B AoCGet 2026 1
 
 ┌─╴test
   $ 57
